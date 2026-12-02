@@ -1,0 +1,38 @@
+{
+  "locations": [
+    {"name": "Warehouse", "is_depot": true, "x_coord": 0, "y_coord": 0},
+    {"name": "Downtown Hub", "is_depot": false, "x_coord": 5.0, "y_coord": 2.0},
+    {"name": "University District", "is_depot": false, "x_coord": 8.0, "y_coord": 6.0},
+    {"name": "City Hospital", "is_depot": false, "x_coord": 3.0, "y_coord": 7.0},
+    {"name": "Mall Junction", "is_depot": false, "x_coord": 7.0, "y_coord": -2.0},
+    {"name": "Residential Zone A", "is_depot": false, "x_coord": -3.0, "y_coord": 5.0},
+    {"name": "Residential Zone B", "is_depot": false, "x_coord": -5.0, "y_coord": -2.0},
+    {"name": "Food Market", "is_depot": false, "x_coord": 2.0, "y_coord": -4.0},
+    {"name": "Business Park", "is_depot": false, "x_coord": 10.0, "y_coord": 1.0},
+    {"name": "Sports Complex", "is_depot": false, "x_coord": -2.0, "y_coord": -6.0},
+    {"name": "Tech District", "is_depot": false, "x_coord": 11.0, "y_coord": 5.0},
+    {"name": "Airport Terminal", "is_depot": false, "x_coord": -6.0, "y_coord": 8.0}
+  ],
+  "edges": [
+    {"from_location": "Warehouse", "to_location": "Downtown Hub", "distance": 5.2, "is_directed": false},
+    {"from_location": "Warehouse", "to_location": "Residential Zone A", "distance": 5.8, "is_directed": false},
+    {"from_location": "Warehouse", "to_location": "Food Market", "distance": 4.5, "is_directed": false},
+    {"from_location": "Warehouse", "to_location": "Residential Zone B", "distance": 5.4, "is_directed": false},
+    {"from_location": "Downtown Hub", "to_location": "University District", "distance": 6.4, "is_directed": false},
+    {"from_location": "Downtown Hub", "to_location": "Mall Junction", "distance": 4.1, "is_directed": false},
+    {"from_location": "Downtown Hub", "to_location": "Business Park", "distance": 5.0, "is_directed": false},
+    {"from_location": "Downtown Hub", "to_location": "City Hospital", "distance": 7.2, "is_directed": false},
+    {"from_location": "University District", "to_location": "City Hospital", "distance": 5.1, "is_directed": false},
+    {"from_location": "University District", "to_location": "Tech District", "distance": 3.2, "is_directed": false},
+    {"from_location": "City Hospital", "to_location": "Residential Zone A", "distance": 6.3, "is_directed": false},
+    {"from_location": "City Hospital", "to_location": "Airport Terminal", "distance": 9.4, "is_directed": false},
+    {"from_location": "Mall Junction", "to_location": "Food Market", "distance": 5.8, "is_directed": false},
+    {"from_location": "Mall Junction", "to_location": "Business Park", "distance": 4.7, "is_directed": false},
+    {"from_location": "Residential Zone A", "to_location": "Airport Terminal", "distance": 7.6, "is_directed": false},
+    {"from_location": "Residential Zone B", "to_location": "Food Market", "distance": 3.6, "is_directed": false},
+    {"from_location": "Residential Zone B", "to_location": "Sports Complex", "distance": 4.0, "is_directed": false},
+    {"from_location": "Food Market", "to_location": "Sports Complex", "distance": 3.5, "is_directed": false},
+    {"from_location": "Business Park", "to_location": "Tech District", "distance": 4.1, "is_directed": false},
+    {"from_location": "Sports Complex", "to_location": "Airport Terminal", "distance": 10.2, "is_directed": false}
+  ]
+}

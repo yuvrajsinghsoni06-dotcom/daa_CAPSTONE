@@ -1,0 +1,12 @@
+[
+  {"name": "Electronics Package", "weight": 2.5, "priority": 5, "deadline": "2024-12-25", "destination": "Downtown Hub", "value": 150.0, "category": "Electronics"},
+  {"name": "Books Bundle", "weight": 4.0, "priority": 2, "deadline": "2024-12-28", "destination": "University District", "value": 45.0, "category": "Books"},
+  {"name": "Medical Supplies", "weight": 1.0, "priority": 5, "deadline": "2024-12-24", "destination": "City Hospital", "value": 200.0, "category": "Medical"},
+  {"name": "Clothing Box", "weight": 3.0, "priority": 3, "deadline": "2024-12-30", "destination": "Mall Junction", "value": 80.0, "category": "Clothing"},
+  {"name": "Fragile Glassware", "weight": 2.0, "priority": 4, "deadline": "2024-12-26", "destination": "Residential Zone A", "value": 120.0, "category": "Fragile"},
+  {"name": "Food Package", "weight": 5.0, "priority": 5, "deadline": "2024-12-24", "destination": "Food Market", "value": 60.0, "category": "Perishable"},
+  {"name": "Office Supplies", "weight": 3.5, "priority": 2, "deadline": "2025-01-02", "destination": "Business Park", "value": 40.0, "category": "Office"},
+  {"name": "Sports Equipment", "weight": 6.0, "priority": 1, "deadline": "2025-01-05", "destination": "Sports Complex", "value": 90.0, "category": "Sports"},
+  {"name": "Toy Collection", "weight": 2.0, "priority": 3, "deadline": "2024-12-25", "destination": "Residential Zone B", "value": 70.0, "category": "Toys"},
+  {"name": "Laptop Computer", "weight": 2.0, "priority": 5, "deadline": "2024-12-24", "destination": "Tech District", "value": 800.0, "category": "Electronics"}
+]

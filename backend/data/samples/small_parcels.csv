@@ -1,0 +1,11 @@
+name,weight,priority,deadline,destination,value,category
+Electronics Package,2.5,5,2024-12-25,Downtown Hub,150.0,Electronics
+Books Bundle,4.0,2,2024-12-28,University District,45.0,Books
+Medical Supplies,1.0,5,2024-12-24,City Hospital,200.0,Medical
+Clothing Box,3.0,3,2024-12-30,Mall Junction,80.0,Clothing
+Fragile Glassware,2.0,4,2024-12-26,Residential Zone A,120.0,Fragile
+Food Package,5.0,5,2024-12-24,Food Market,60.0,Perishable
+Office Supplies,3.5,2,2025-01-02,Business Park,40.0,Office
+Sports Equipment,6.0,1,2025-01-05,Sports Complex,90.0,Sports
+Toy Collection,2.0,3,2024-12-25,Residential Zone B,70.0,Toys
+Laptop Computer,2.0,5,2024-12-24,Tech District,800.0,Electronics

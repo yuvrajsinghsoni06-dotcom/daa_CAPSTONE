@@ -1,0 +1,452 @@
+[
+  {
+    "name": "Parcel 001",
+    "weight": 2.1,
+    "priority": 3,
+    "deadline": "2025-01-13",
+    "destination": "Mall Junction",
+    "value": 127.14,
+    "category": "Books"
+  },
+  {
+    "name": "Parcel 002",
+    "weight": 11.2,
+    "priority": 5,
+    "deadline": "2025-01-14",
+    "destination": "University District",
+    "value": 303.44,
+    "category": "Electronics"
+  },
+  {
+    "name": "Parcel 003",
+    "weight": 1.9,
+    "priority": 2,
+    "deadline": "2024-12-24",
+    "destination": "Downtown Hub",
+    "value": 289.4,
+    "category": "Toys"
+  },
+  {
+    "name": "Parcel 004",
+    "weight": 3.7,
+    "priority": 5,
+    "deadline": "2025-01-06",
+    "destination": "Residential Zone A",
+    "value": 408.53,
+    "category": "Electronics"
+  },
+  {
+    "name": "Parcel 005",
+    "weight": 12.2,
+    "priority": 4,
+    "deadline": "2025-01-17",
+    "destination": "Residential Zone B",
+    "value": 153.38,
+    "category": "Clothing"
+  },
+  {
+    "name": "Parcel 006",
+    "weight": 11.6,
+    "priority": 1,
+    "deadline": "2025-01-23",
+    "destination": "University District",
+    "value": 202.37,
+    "category": "Perishable"
+  },
+  {
+    "name": "Parcel 007",
+    "weight": 5.5,
+    "priority": 3,
+    "deadline": "2025-01-20",
+    "destination": "Downtown Hub",
+    "value": 370.27,
+    "category": "Toys"
+  },
+  {
+    "name": "Parcel 008",
+    "weight": 14.6,
+    "priority": 4,
+    "deadline": "2024-12-27",
+    "destination": "University District",
+    "value": 284.98,
+    "category": "Perishable"
+  },
+  {
+    "name": "Parcel 009",
+    "weight": 3.3,
+    "priority": 1,
+    "deadline": "2025-01-11",
+    "destination": "Downtown Hub",
+    "value": 337.41,
+    "category": "Fragile"
+  },
+  {
+    "name": "Parcel 010",
+    "weight": 12.9,
+    "priority": 1,
+    "deadline": "2024-12-26",
+    "destination": "Business Park",
+    "value": 153.43,
+    "category": "Perishable"
+  },
+  {
+    "name": "Parcel 011",
+    "weight": 5.9,
+    "priority": 2,
+    "deadline": "2024-12-29",
+    "destination": "Residential Zone A",
+    "value": 356.87,
+    "category": "Books"
+  },
+  {
+    "name": "Parcel 012",
+    "weight": 9.7,
+    "priority": 5,
+    "deadline": "2025-01-12",
+    "destination": "Mall Junction",
+    "value": 98.43,
+    "category": "Office"
+  },
+  {
+    "name": "Parcel 013",
+    "weight": 14.8,
+    "priority": 5,
+    "deadline": "2025-01-01",
+    "destination": "Mall Junction",
+    "value": 348.61,
+    "category": "Electronics"
+  },
+  {
+    "name": "Parcel 014",
+    "weight": 12.4,
+    "priority": 3,
+    "deadline": "2024-12-31",
+    "destination": "Business Park",
+    "value": 148.52,
+    "category": "Clothing"
+  },
+  {
+    "name": "Parcel 015",
+    "weight": 14.2,
+    "priority": 3,
+    "deadline": "2025-01-22",
+    "destination": "Mall Junction",
+    "value": 334.61,
+    "category": "Office"
+  },
+  {
+    "name": "Parcel 016",
+    "weight": 13.8,
+    "priority": 4,
+    "deadline": "2025-01-21",
+    "destination": "City Hospital",
+    "value": 147.14,
+    "category": "Clothing"
+  },
+  {
+    "name": "Parcel 017",
+    "weight": 8.6,
+    "priority": 3,
+    "deadline": "2025-01-16",
+    "destination": "Business Park",
+    "value": 450.95,
+    "category": "Office"
+  },
+  {
+    "name": "Parcel 018",
+    "weight": 3.7,
+    "priority": 2,
+    "deadline": "2025-01-04",
+    "destination": "Sports Complex",
+    "value": 63.64,
+    "category": "Electronics"
+  },
+  {
+    "name": "Parcel 019",
+    "weight": 2.1,
+    "priority": 2,
+    "deadline": "2025-01-20",
+    "destination": "Business Park",
+    "value": 306.28,
+    "category": "Office"
+  },
+  {
+    "name": "Parcel 020",
+    "weight": 9.1,
+    "priority": 4,
+    "deadline": "2025-01-05",
+    "destination": "Residential Zone A",
+    "value": 486.12,
+    "category": "Electronics"
+  },
+  {
+    "name": "Parcel 021",
+    "weight": 11.0,
+    "priority": 5,
+    "deadline": "2025-01-14",
+    "destination": "Residential Zone A",
+    "value": 388.93,
+    "category": "Perishable"
+  },
+  {
+    "name": "Parcel 022",
+    "weight": 4.8,
+    "priority": 2,
+    "deadline": "2024-12-27",
+    "destination": "Sports Complex",
+    "value": 21.56,
+    "category": "Fragile"
+  },
+  {
+    "name": "Parcel 023",
+    "weight": 11.5,
+    "priority": 5,
+    "deadline": "2025-01-09",
+    "destination": "University District",
+    "value": 437.85,
+    "category": "Fragile"
+  },
+  {
+    "name": "Parcel 024",
+    "weight": 9.8,
+    "priority": 5,
+    "deadline": "2025-01-19",
+    "destination": "Mall Junction",
+    "value": 93.36,
+    "category": "Medical"
+  },
+  {
+    "name": "Parcel 025",
+    "weight": 14.3,
+    "priority": 5,
+    "deadline": "2025-01-10",
+    "destination": "Downtown Hub",
+    "value": 307.49,
+    "category": "Sports"
+  },
+  {
+    "name": "Parcel 026",
+    "weight": 2.1,
+    "priority": 3,
+    "deadline": "2024-12-24",
+    "destination": "Residential Zone A",
+    "value": 134.94,
+    "category": "Clothing"
+  },
+  {
+    "name": "Parcel 027",
+    "weight": 8.7,
+    "priority": 1,
+    "deadline": "2025-01-21",
+    "destination": "University District",
+    "value": 371.32,
+    "category": "Books"
+  },
+  {
+    "name": "Parcel 028",
+    "weight": 8.2,
+    "priority": 2,
+    "deadline": "2025-01-17",
+    "destination": "City Hospital",
+    "value": 336.68,
+    "category": "Toys"
+  },
+  {
+    "name": "Parcel 029",
+    "weight": 4.3,
+    "priority": 5,
+    "deadline": "2024-12-29",
+    "destination": "Business Park",
+    "value": 482.89,
+    "category": "Toys"
+  },
+  {
+    "name": "Parcel 030",
+    "weight": 11.1,
+    "priority": 2,
+    "deadline": "2025-01-17",
+    "destination": "Residential Zone A",
+    "value": 211.52,
+    "category": "Perishable"
+  },
+  {
+    "name": "Parcel 031",
+    "weight": 13.5,
+    "priority": 4,
+    "deadline": "2025-01-07",
+    "destination": "University District",
+    "value": 138.99,
+    "category": "Books"
+  },
+  {
+    "name": "Parcel 032",
+    "weight": 0.8,
+    "priority": 5,
+    "deadline": "2025-01-03",
+    "destination": "Mall Junction",
+    "value": 302.45,
+    "category": "Electronics"
+  },
+  {
+    "name": "Parcel 033",
+    "weight": 10.8,
+    "priority": 1,
+    "deadline": "2024-12-26",
+    "destination": "Mall Junction",
+    "value": 52.35,
+    "category": "Electronics"
+  },
+  {
+    "name": "Parcel 034",
+    "weight": 5.3,
+    "priority": 5,
+    "deadline": "2025-01-20",
+    "destination": "Mall Junction",
+    "value": 153.67,
+    "category": "Sports"
+  },
+  {
+    "name": "Parcel 035",
+    "weight": 8.3,
+    "priority": 5,
+    "deadline": "2024-12-30",
+    "destination": "Sports Complex",
+    "value": 136.64,
+    "category": "Sports"
+  },
+  {
+    "name": "Parcel 036",
+    "weight": 6.4,
+    "priority": 1,
+    "deadline": "2025-01-18",
+    "destination": "University District",
+    "value": 336.31,
+    "category": "Perishable"
+  },
+  {
+    "name": "Parcel 037",
+    "weight": 6.5,
+    "priority": 1,
+    "deadline": "2025-01-06",
+    "destination": "University District",
+    "value": 49.09,
+    "category": "Perishable"
+  },
+  {
+    "name": "Parcel 038",
+    "weight": 13.0,
+    "priority": 2,
+    "deadline": "2025-01-18",
+    "destination": "Mall Junction",
+    "value": 111.3,
+    "category": "Sports"
+  },
+  {
+    "name": "Parcel 039",
+    "weight": 6.6,
+    "priority": 3,
+    "deadline": "2024-12-28",
+    "destination": "Sports Complex",
+    "value": 139.91,
+    "category": "Books"
+  },
+  {
+    "name": "Parcel 040",
+    "weight": 12.2,
+    "priority": 5,
+    "deadline": "2025-01-07",
+    "destination": "University District",
+    "value": 44.28,
+    "category": "Toys"
+  },
+  {
+    "name": "Parcel 041",
+    "weight": 0.7,
+    "priority": 1,
+    "deadline": "2025-01-19",
+    "destination": "Mall Junction",
+    "value": 99.83,
+    "category": "Sports"
+  },
+  {
+    "name": "Parcel 042",
+    "weight": 3.6,
+    "priority": 4,
+    "deadline": "2025-01-08",
+    "destination": "Downtown Hub",
+    "value": 99.03,
+    "category": "Electronics"
+  },
+  {
+    "name": "Parcel 043",
+    "weight": 4.3,
+    "priority": 4,
+    "deadline": "2025-01-05",
+    "destination": "Residential Zone A",
+    "value": 223.04,
+    "category": "Toys"
+  },
+  {
+    "name": "Parcel 044",
+    "weight": 10.9,
+    "priority": 2,
+    "deadline": "2025-01-14",
+    "destination": "Mall Junction",
+    "value": 162.42,
+    "category": "Electronics"
+  },
+  {
+    "name": "Parcel 045",
+    "weight": 11.2,
+    "priority": 1,
+    "deadline": "2025-01-11",
+    "destination": "Residential Zone B",
+    "value": 47.44,
+    "category": "Sports"
+  },
+  {
+    "name": "Parcel 046",
+    "weight": 13.8,
+    "priority": 5,
+    "deadline": "2025-01-09",
+    "destination": "City Hospital",
+    "value": 47.3,
+    "category": "Toys"
+  },
+  {
+    "name": "Parcel 047",
+    "weight": 12.8,
+    "priority": 1,
+    "deadline": "2024-12-26",
+    "destination": "University District",
+    "value": 344.1,
+    "category": "Clothing"
+  },
+  {
+    "name": "Parcel 048",
+    "weight": 2.2,
+    "priority": 5,
+    "deadline": "2025-01-05",
+    "destination": "Mall Junction",
+    "value": 297.88,
+    "category": "Electronics"
+  },
+  {
+    "name": "Parcel 049",
+    "weight": 1.7,
+    "priority": 5,
+    "deadline": "2025-01-12",
+    "destination": "Residential Zone B",
+    "value": 468.66,
+    "category": "Clothing"
+  },
+  {
+    "name": "Parcel 050",
+    "weight": 10.9,
+    "priority": 2,
+    "deadline": "2025-01-14",
+    "destination": "Residential Zone A",
+    "value": 209.98,
+    "category": "Fragile"
+  }
+]

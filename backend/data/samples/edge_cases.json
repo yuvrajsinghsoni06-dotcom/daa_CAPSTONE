@@ -1,0 +1,15 @@
+{
+  "zero_weight_test": [],
+  "single_item": [
+    {"name": "Solo Package", "weight": 5.0, "priority": 3, "deadline": "2024-12-25", "destination": "Downtown Hub", "value": 100.0}
+  ],
+  "all_exceed_capacity": [
+    {"name": "Heavy Box 1", "weight": 50.0, "priority": 5, "deadline": "2024-12-25", "destination": "Downtown Hub", "value": 500.0},
+    {"name": "Heavy Box 2", "weight": 60.0, "priority": 4, "deadline": "2024-12-25", "destination": "City Hospital", "value": 400.0}
+  ],
+  "equal_values": [
+    {"name": "Item A", "weight": 2.0, "priority": 3, "deadline": "2024-12-25", "destination": "Downtown Hub", "value": 100.0},
+    {"name": "Item B", "weight": 2.0, "priority": 3, "deadline": "2024-12-25", "destination": "City Hospital", "value": 100.0},
+    {"name": "Item C", "weight": 2.0, "priority": 3, "deadline": "2024-12-25", "destination": "Mall Junction", "value": 100.0}
+  ]
+}
